@@ -1,0 +1,86 @@
+/* FindIt Midnight Purple design system */
+.root {
+    -fx-font-family: "Segoe UI", "Inter", sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #F6F4FA;
+}
+.label { -fx-text-fill: #29243A; }
+.text-field, .password-field, .text-area, .combo-box, .date-picker {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E5E0EE;
+    -fx-border-radius: 9px;
+    -fx-background-radius: 9px;
+    -fx-padding: 9px 11px;
+    -fx-text-fill: #28223A;
+    -fx-prompt-text-fill: #9690A5;
+}
+.text-field:focused, .password-field:focused, .text-area:focused,
+.combo-box:focused, .date-picker:focused {
+    -fx-border-color: #8962D5;
+    -fx-effect: dropshadow(three-pass-box, rgba(128,86,213,.13), 8, 0, 0, 1);
+}
+.button {
+    -fx-cursor: hand;
+    -fx-font-weight: 600;
+    -fx-background-radius: 9px;
+    -fx-padding: 10px 16px;
+}
+.button:disabled { -fx-opacity: .55; }
+.findit-primary {
+    -fx-background-color: #8056D5;
+    -fx-text-fill: white;
+}
+.findit-primary:hover { -fx-background-color: #7046C4; }
+.findit-secondary {
+    -fx-background-color: #EEE9F8;
+    -fx-text-fill: #493477;
+}
+.findit-secondary:hover { -fx-background-color: #E3DAF4; }
+.findit-sidebar {
+    -fx-background-color: #17152D;
+}
+.findit-nav {
+    -fx-background-color: transparent;
+    -fx-text-fill: #E9E4F3;
+    -fx-font-size: 13px;
+    -fx-font-weight: 500;
+    -fx-padding: 12px 13px;
+    -fx-background-radius: 9px;
+}
+.findit-nav:hover, .findit-nav-active {
+    -fx-background-color: #332A50;
+    -fx-text-fill: white;
+}
+.findit-card {
+    -fx-background-color: white;
+    -fx-background-radius: 14px;
+    -fx-border-color: #E9E5F0;
+    -fx-border-radius: 14px;
+    -fx-padding: 18px;
+}
+.findit-page-title {
+    -fx-font-size: 25px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #242039;
+}
+.findit-topbar {
+    -fx-background-color: white;
+    -fx-border-color: transparent transparent #ECE8F1 transparent;
+    -fx-padding: 15px 28px;
+}
+.findit-muted { -fx-text-fill: #77738B; }
+.scroll-pane, .scroll-pane > .viewport { -fx-background-color: #F6F4FA; }
+.separator .line { -fx-border-color: #3A3450; }
+.check-box { -fx-text-fill: #39334A; }
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #E9E5F0;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+}
+
+.dialog-pane { -fx-background-color: #F8F6FC; }
+.dialog-pane > .content { -fx-padding: 16px; }
+.dialog-pane > .button-bar > .container { -fx-padding: 10px 14px 14px; }
+.date-picker .arrow-button { -fx-background-color: #EEE9F8; -fx-background-radius: 0 8 8 0; }
+.text-area .content { -fx-background-color: white; -fx-background-radius: 8px; }
